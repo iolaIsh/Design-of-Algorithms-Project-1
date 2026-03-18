@@ -1,0 +1,62 @@
+method B, n=100 g=5, sortingOps=0, distanceOps=14500, iters=14
+
+method C, n=100 g=5, sortingOps=0, distanceOps=8900, iters=14
+
+method B, n=100 g=10, sortingOps=0, distanceOps=9000, iters=4
+
+method C, n=100 g=10, sortingOps=0, distanceOps=8700, iters=7
+
+method B, n=100 g=20, sortingOps=0, distanceOps=22000, iters=5
+
+method C, n=100 g=20, sortingOps=0, distanceOps=12500, iters=5
+
+method B, n=100 g=50, sortingOps=0, distanceOps=35000, iters=3
+
+method C, n=100 g=50, sortingOps=0, distanceOps=260000, iters=50
+
+method B, n=100 g=70, sortingOps=0, distanceOps=63000, iters=4
+
+method C, n=100 g=70, sortingOps=0, distanceOps=28300, iters=3
+
+method C, n=100 g=50, sortingOps=0, distanceOps=260000, iters=50
+
+method B, n=500 g=20, sortingOps=0, distanceOps=110000, iters=5
+
+method C, n=500 g=20, sortingOps=0, distanceOps=104500, iters=9
+
+method B, n=500 g=100, sortingOps=0, distanceOps=650000, iters=6
+
+method C, n=500 g=100, sortingOps=0, distanceOps=403500, iters=7
+
+method C, n=500 g=5, sortingOps=0, distanceOps=26500, iters=8
+
+method B, n=500 g=5, sortingOps=0, distanceOps=42500, iters=8
+
+method B, n=5 g=2, sortingOps=0, distanceOps=50, iters=2
+
+method C, n=5 g=2, sortingOps=0, distanceOps=40, iters=2
+
+method B, n=70 g=2, sortingOps=0, distanceOps=980, iters=3
+
+method C, n=70 g=2, sortingOps=0, distanceOps=560, iters=2
+
+method B, n=70 g=4, sortingOps=0, distanceOps=1400, iters=2
+
+method C, n=70 g=4, sortingOps=0, distanceOps=1330, iters=3
+
+method B, n=1000 g=5, sortingOps=0, distanceOps=175000, iters=17
+
+method C, n=1000 g=5, sortingOps=0, distanceOps=83000, iters=13
+
+method C, n=1000 g=250, sortingOps=0, distanceOps=12800000, iters=50
+
+method B, n=1000 g=250, sortingOps=0, distanceOps=2750000, iters=5
+
+method B, n=10000 g=100, sortingOps=0, distanceOps=37000000, iters=18
+
+method C, n=10000 g=100, sortingOps=0, distanceOps=18170000, iters=17
+
+method C, n=10000 g=1000, sortingOps=0, distanceOps=510500000, iters=50
+
+method B, n=10000 g=1000, sortingOps=0, distanceOps=170000000, iters=8
+
